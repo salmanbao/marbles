@@ -1,6 +1,5 @@
 **/launchConfigurations
 **/node_modules
-**/.vscode
 **/temp
 **/public/logs/**
 .idea
@@ -17,3 +16,4 @@ app_state*
 /config/crypto/hsbn
 /config/blockchain_creds_dev2.json
 /config/marbles_dev2.json
+config.bat
