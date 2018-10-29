@@ -1,6 +1,5 @@
 **/launchConfigurations
 **/node_modules
-**/.vscode
 **/temp
 **/public/logs/**
 .idea
@@ -19,3 +18,4 @@ app_state*
 /config/marbles_dev2.json
 /config/temp.json
 package-lock.json
+config.bat
